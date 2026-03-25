@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 50px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    float: left;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    text-align: center;
+}
+
+.nav-links a {
+    display: inline-block;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.user {
+    float: right;
+}
+
+.user button {
+    padding: 8px 15px;
+    background: #00acc1;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Clear float */
+.navbar::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    padding-top: 80px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+/* Left */
+.left {
+    float: left;
+    width: 50%;
+}
+
+.left h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.left span {
+    color: #00acc1;
+}
+
+.left p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #00acc1;
+    color: white;
+    border: none;
+}
+
+/* Right */
+.right {
+    float: left;
+    width: 50%;
+    text-align: center;
+}
+
+.right img {
+    width: 100%;
+}
+
+/* Clear float */
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
